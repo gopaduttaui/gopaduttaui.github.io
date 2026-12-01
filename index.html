@@ -148,6 +148,14 @@ body.portfolio-home{--dark:#101011;--light:#f7f5f3;--accent:#e7abff;--subtle:#c3
 @media(max-width:550px){.drive-grid{grid-template-columns:1fr}.portfolio-home .ref-mosaic{padding-inline:4vw}}
 @media(prefers-reduced-motion:reduce){.drive-card{transition:none}.drive-card:hover{transform:none}}
 </style>
+<style>
+.drive-player{aspect-ratio:4/3;overflow:hidden;background:#17151b}
+.drive-player iframe{display:block;width:100%;height:100%;border:0}
+.drive-card[data-category="Video"] .drive-player{aspect-ratio:16/9}
+.ref-mosaic .drive-player{aspect-ratio:1.4;border-radius:.85rem;border:1px solid #ffffff30}
+.drive-open{border:1px solid #fff4;border-radius:50%;display:grid!important;place-items:center;width:2rem;height:2rem;flex-shrink:0}
+.drive-open:hover{border-color:var(--accent);color:var(--accent)}
+</style>
 </head>
 <body class="portfolio-home">
   <a class="skip" href="#work">Skip to work</a>
@@ -161,11 +169,11 @@ body.portfolio-home{--dark:#101011;--light:#f7f5f3;--accent:#e7abff;--subtle:#c3
         <a class="ref-pill" href="#contact">Contact me <span aria-hidden="true">↗</span></a>
       </div>
     </section>
-    <div class="ref-mosaic" aria-label="Explore selected work">
-      <a class="drive-tile" href="https://drive.google.com/file/d/1yRhjAuBN8wgLFMZXOcC_Z5D4NEjH_e-a/view" target="_blank" rel="noopener noreferrer" aria-label="Café Brew, Menu design on Google Drive"><img src="assets/project-5.webp" alt="" loading="lazy"><span>Café Brew<small>Branding ↗</small></span></a>
-      <a class="drive-tile" href="https://drive.google.com/file/d/18ZE7liNDu12_yYAS1K5HKVVuIeDbMdH6/view" target="_blank" rel="noopener noreferrer" aria-label="Halloween, AI-assisted campaign visual on Google Drive"><span>Halloween<small>Graphics ↗</small></span></a>
-      <a class="drive-tile" href="https://drive.google.com/file/d/1FJhkDtH1gXFDsZC7vWg4ftXZBGsaIsQL/view" target="_blank" rel="noopener noreferrer" aria-label="FreshyZo, Video edit on Google Drive"><span>FreshyZo<small>Video ↗</small></span></a>
-      <a class="drive-tile" href="https://drive.google.com/file/d/1oAkVJehMGmoAnLM9M4_Lm6SGfInrCELh/view" target="_blank" rel="noopener noreferrer" aria-label="Café Brew, Business card mockup on Google Drive"><img src="assets/project-5.webp" alt="" loading="lazy"><span>Café Brew<small>Branding ↗</small></span></a>
+    <div class="ref-mosaic" aria-label="Featured previews">
+      <div class="drive-player"><iframe src="https://drive.google.com/file/d/1yRhjAuBN8wgLFMZXOcC_Z5D4NEjH_e-a/preview" title="Café Brew — Menu design" loading="lazy" allow="fullscreen; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+      <div class="drive-player"><iframe src="https://drive.google.com/file/d/18ZE7liNDu12_yYAS1K5HKVVuIeDbMdH6/preview" title="Halloween — AI-assisted campaign visual" loading="lazy" allow="fullscreen; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+      <div class="drive-player"><iframe src="https://drive.google.com/file/d/1oAkVJehMGmoAnLM9M4_Lm6SGfInrCELh/preview" title="Café Brew — Business card mockup" loading="lazy" allow="fullscreen; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+      <div class="drive-player"><iframe src="https://drive.google.com/file/d/14acGZ2cGy-tAyxtMWb6inMxuMQ8mGAKK/preview" title="Kali Puja — Festive social creative" loading="lazy" allow="fullscreen; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
     </div>
     <section id="about" class="about-section"><div class="wrap about-grid"><div><h2>About me</h2></div><div class="about-copy"><p class="lead">I bring design, editing and motion together to make communication feel a little more human.</p><p>From a brand's first impression to the last frame of a reel, I enjoy shaping ideas with clarity, character and purpose. My work spans social campaigns, brand identities, promotional videos, infographics and AI-assisted visuals.</p><p>I hold a B.A. (Honours) in English from the University of Calcutta. That storytelling foundation still shapes the way I design today.</p><div class="fact-row"><div><strong>20<span>+</span></strong><small>clients served</small></div><div><strong>2024</strong><small>professional start</small></div><div><strong>∞</strong><small>ideas to explore</small></div></div><a href="assets/Gopa-Dutta-Resume.pdf" download class="outline-button">Download résumé <span>↗</span></a></div></div></section>
     <section class="ref-services" id="services">
@@ -188,52 +196,60 @@ body.portfolio-home{--dark:#101011;--light:#f7f5f3;--accent:#e7abff;--subtle:#c3
       </div>
       <div id="project-grid" class="drive-grid">
         <article class="drive-card" data-category="Branding">
-          <a href="https://drive.google.com/file/d/1yRhjAuBN8wgLFMZXOcC_Z5D4NEjH_e-a/view" target="_blank" rel="noopener noreferrer">
-            <div class="drive-art"><img src="assets/project-5.webp" alt="" loading="lazy"><span>Café Brew</span></div>
-            <div class="drive-meta"><div><small>Branding</small><h3>Menu design</h3></div><span aria-hidden="true">↗</span></div>
-          </a>
+          <div class="drive-player"><iframe src="https://drive.google.com/file/d/1yRhjAuBN8wgLFMZXOcC_Z5D4NEjH_e-a/preview" title="Café Brew — Menu design" loading="lazy" allow="fullscreen; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="drive-meta">
+            <div><small>Branding</small><h3>Café Brew · Menu design</h3></div>
+            <a class="drive-open" href="https://drive.google.com/file/d/1yRhjAuBN8wgLFMZXOcC_Z5D4NEjH_e-a/view" target="_blank" rel="noopener noreferrer" aria-label="Open Café Brew in Drive">↗</a>
+          </div>
         </article>
         <article class="drive-card" data-category="Graphics">
-          <a href="https://drive.google.com/file/d/18ZE7liNDu12_yYAS1K5HKVVuIeDbMdH6/view" target="_blank" rel="noopener noreferrer">
-            <div class="drive-art"><span>Halloween</span></div>
-            <div class="drive-meta"><div><small>Graphics</small><h3>AI-assisted campaign visual</h3></div><span aria-hidden="true">↗</span></div>
-          </a>
+          <div class="drive-player"><iframe src="https://drive.google.com/file/d/18ZE7liNDu12_yYAS1K5HKVVuIeDbMdH6/preview" title="Halloween — AI-assisted campaign visual" loading="lazy" allow="fullscreen; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="drive-meta">
+            <div><small>Graphics</small><h3>Halloween · AI-assisted campaign visual</h3></div>
+            <a class="drive-open" href="https://drive.google.com/file/d/18ZE7liNDu12_yYAS1K5HKVVuIeDbMdH6/view" target="_blank" rel="noopener noreferrer" aria-label="Open Halloween in Drive">↗</a>
+          </div>
         </article>
         <article class="drive-card" data-category="Video">
-          <a href="https://drive.google.com/file/d/1FJhkDtH1gXFDsZC7vWg4ftXZBGsaIsQL/view" target="_blank" rel="noopener noreferrer">
-            <div class="drive-art"><span>FreshyZo</span></div>
-            <div class="drive-meta"><div><small>Video</small><h3>Video edit</h3></div><span aria-hidden="true">↗</span></div>
-          </a>
+          <div class="drive-player"><iframe src="https://drive.google.com/file/d/1FJhkDtH1gXFDsZC7vWg4ftXZBGsaIsQL/preview" title="FreshyZo — Video edit" loading="lazy" allow="fullscreen; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="drive-meta">
+            <div><small>Video</small><h3>FreshyZo · Video edit</h3></div>
+            <a class="drive-open" href="https://drive.google.com/file/d/1FJhkDtH1gXFDsZC7vWg4ftXZBGsaIsQL/view" target="_blank" rel="noopener noreferrer" aria-label="Open FreshyZo in Drive">↗</a>
+          </div>
         </article>
         <article class="drive-card" data-category="Branding">
-          <a href="https://drive.google.com/file/d/1oAkVJehMGmoAnLM9M4_Lm6SGfInrCELh/view" target="_blank" rel="noopener noreferrer">
-            <div class="drive-art"><img src="assets/project-5.webp" alt="" loading="lazy"><span>Café Brew</span></div>
-            <div class="drive-meta"><div><small>Branding</small><h3>Business card mockup</h3></div><span aria-hidden="true">↗</span></div>
-          </a>
+          <div class="drive-player"><iframe src="https://drive.google.com/file/d/1oAkVJehMGmoAnLM9M4_Lm6SGfInrCELh/preview" title="Café Brew — Business card mockup" loading="lazy" allow="fullscreen; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="drive-meta">
+            <div><small>Branding</small><h3>Café Brew · Business card mockup</h3></div>
+            <a class="drive-open" href="https://drive.google.com/file/d/1oAkVJehMGmoAnLM9M4_Lm6SGfInrCELh/view" target="_blank" rel="noopener noreferrer" aria-label="Open Café Brew in Drive">↗</a>
+          </div>
         </article>
         <article class="drive-card" data-category="Graphics">
-          <a href="https://drive.google.com/file/d/14acGZ2cGy-tAyxtMWb6inMxuMQ8mGAKK/view" target="_blank" rel="noopener noreferrer">
-            <div class="drive-art"><span>Kali Puja</span></div>
-            <div class="drive-meta"><div><small>Graphics</small><h3>Festive social creative</h3></div><span aria-hidden="true">↗</span></div>
-          </a>
+          <div class="drive-player"><iframe src="https://drive.google.com/file/d/14acGZ2cGy-tAyxtMWb6inMxuMQ8mGAKK/preview" title="Kali Puja — Festive social creative" loading="lazy" allow="fullscreen; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="drive-meta">
+            <div><small>Graphics</small><h3>Kali Puja · Festive social creative</h3></div>
+            <a class="drive-open" href="https://drive.google.com/file/d/14acGZ2cGy-tAyxtMWb6inMxuMQ8mGAKK/view" target="_blank" rel="noopener noreferrer" aria-label="Open Kali Puja in Drive">↗</a>
+          </div>
         </article>
         <article class="drive-card" data-category="Video">
-          <a href="https://drive.google.com/file/d/19RZ8oslBZhyXhwypSr8uKSYJAYwnVunh/view" target="_blank" rel="noopener noreferrer">
-            <div class="drive-art"><span>Digi Expert</span></div>
-            <div class="drive-meta"><div><small>Video</small><h3>Marketing video</h3></div><span aria-hidden="true">↗</span></div>
-          </a>
+          <div class="drive-player"><iframe src="https://drive.google.com/file/d/19RZ8oslBZhyXhwypSr8uKSYJAYwnVunh/preview" title="Digi Expert — Marketing video" loading="lazy" allow="fullscreen; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="drive-meta">
+            <div><small>Video</small><h3>Digi Expert · Marketing video</h3></div>
+            <a class="drive-open" href="https://drive.google.com/file/d/19RZ8oslBZhyXhwypSr8uKSYJAYwnVunh/view" target="_blank" rel="noopener noreferrer" aria-label="Open Digi Expert in Drive">↗</a>
+          </div>
         </article>
         <article class="drive-card" data-category="Graphics">
-          <a href="https://drive.google.com/file/d/1FsmjDNQ93b_Tp2Auekqis-3LDAeH8WIV/view" target="_blank" rel="noopener noreferrer">
-            <div class="drive-art"><span>Navratri</span></div>
-            <div class="drive-meta"><div><small>Graphics</small><h3>Festive social creative</h3></div><span aria-hidden="true">↗</span></div>
-          </a>
+          <div class="drive-player"><iframe src="https://drive.google.com/file/d/1FsmjDNQ93b_Tp2Auekqis-3LDAeH8WIV/preview" title="Navratri — Festive social creative" loading="lazy" allow="fullscreen; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="drive-meta">
+            <div><small>Graphics</small><h3>Navratri · Festive social creative</h3></div>
+            <a class="drive-open" href="https://drive.google.com/file/d/1FsmjDNQ93b_Tp2Auekqis-3LDAeH8WIV/view" target="_blank" rel="noopener noreferrer" aria-label="Open Navratri in Drive">↗</a>
+          </div>
         </article>
         <article class="drive-card" data-category="Video">
-          <a href="https://drive.google.com/file/d/1Ls-P9D7Pt8myhAnMdZ00c3DBgIzmNWkx/view" target="_blank" rel="noopener noreferrer">
-            <div class="drive-art"><span>1 BHK</span></div>
-            <div class="drive-meta"><div><small>Video</small><h3>Property video edit</h3></div><span aria-hidden="true">↗</span></div>
-          </a>
+          <div class="drive-player"><iframe src="https://drive.google.com/file/d/1Ls-P9D7Pt8myhAnMdZ00c3DBgIzmNWkx/preview" title="1 BHK — Property video edit" loading="lazy" allow="fullscreen; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+          <div class="drive-meta">
+            <div><small>Video</small><h3>1 BHK · Property video edit</h3></div>
+            <a class="drive-open" href="https://drive.google.com/file/d/1Ls-P9D7Pt8myhAnMdZ00c3DBgIzmNWkx/view" target="_blank" rel="noopener noreferrer" aria-label="Open 1 BHK in Drive">↗</a>
+          </div>
         </article>
       </div>
       <a class="all-work" href="https://drive.google.com/drive/folders/1VXmWuA41Q9rZB9imsKDU5ObPt0mXDiZ_" target="_blank" rel="noopener noreferrer">Open portfolio folder on Drive <span aria-hidden="true">↗</span></a>
